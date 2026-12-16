@@ -3,7 +3,7 @@
 import os
 
 LINE = ("woke up. bowl is 94% full which is basically empty. "
-        "also i knocked your keys into your shoe. you're welcome")
+        "also your keys are in your shoe now. you're welcome")
 
 
 def main():
